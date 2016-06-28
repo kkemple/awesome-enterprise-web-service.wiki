@@ -1,0 +1,1 @@
+Source code is transpiled by [Babel](https://babeljs.io) via `npm run compile`. Code compiles to the `lib` directory from the `src` directory. Currently only the `ES2015` plugin is used.
