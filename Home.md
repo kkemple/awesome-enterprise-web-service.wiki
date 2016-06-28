@@ -6,16 +6,16 @@ AEWS aims to showcase how these needs can be covered in a Node.js environment, u
 
 To get familiar with the project you should read the documentation:
 
-- [Project Setup](../Project-Setup)
-- [NPM Run Scripts](../NPM-Run-Scripts)
-- [Web Services and Plugins](../Web-Services-and-Plugins)
-- [Data Management](../Data-Management)
-- [Authentication and Authorization](../Authentication-and-Authorization)
-- [Configuration](../Configuration)
-- [Environment Variables](../Environment-Variables)
-- [API Documentation](../API-Documentation)
-- [Code Quality, Testing, and Security](../Code-Quality,-Testing,-and-Security)
-- [Transpiling](../Transpiling)
-- [Packaging and Deployments](../Packaging-and-Deployments)
-- [Monitoring and Metrics](../Monitoring-and-Metrics)
+- [Project Setup](./Project-Setup)
+- [NPM Run Scripts](./NPM-Run-Scripts)
+- [Web Services and Plugins](./Web-Services-and-Plugins)
+- [Data Management](./Data-Management)
+- [Authentication and Authorization](./Authentication-and-Authorization)
+- [Configuration](./Configuration)
+- [Environment Variables](./Environment-Variables)
+- [API Documentation](./API-Documentation)
+- [Code Quality, Testing, and Security](./Code-Quality,-Testing,-and-Security)
+- [Transpiling](./Transpiling)
+- [Packaging and Deployments](./Packaging-and-Deployments)
+- [Monitoring and Metrics](./Monitoring-and-Metrics)
 
