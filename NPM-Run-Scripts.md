@@ -1,5 +1,5 @@
 ```json
-{{
+{
   "audit": "nsp check",
   "compile": "rimraf lib && babel src --out-dir lib --source-maps inline",
   "db:migrate": "sequelize db:migrate",
