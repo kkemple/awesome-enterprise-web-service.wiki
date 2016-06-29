@@ -13,7 +13,7 @@ To get familiar with the project you should read the documentation:
 - [Authentication and Authorization](./Authentication-and-Authorization)
 - [Configuration](./Configuration)
 - [Environment Variables](./Environment-Variables)
-- [API Documentation](./API-Documentation)
+- [Documentation](./Documentation)
 - [Code Quality, Testing, and Security](./Code-Quality,-Testing,-and-Security)
 - [Transpiling](./Transpiling)
 - [Packaging and Deployments](./Packaging-and-Deployments)
